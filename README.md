@@ -4,6 +4,19 @@ A full-stack MERN application that allows users to browse senior wellness and mo
 
 ---
 
+## 📸 Application Screenshots
+
+### 🏠 Home Page & Wellness Services
+![Home Page](docs/screenshots/home_page.png)
+
+### 📅 Real-Time Slot Selection
+![Slot Selection](docs/screenshots/slot_selection.png)
+
+### 📊 User Booking Dashboard
+![User Dashboard](docs/screenshots/dashboard.png)
+
+---
+
 ## Features
 
 - JWT-based user authentication (register / login / protected routes)
@@ -50,6 +63,11 @@ Route → Middleware → Controller → Service → Mongoose Model
 
 ```
 Slot/
+├── docs/
+│   └── screenshots/
+│       ├── home_page.png
+│       ├── slot_selection.png
+│       └── dashboard.png
 ├── server/
 │   ├── config/db.js
 │   ├── constants/index.js
